@@ -1,0 +1,11 @@
+{
+  "name": "@cwa-dev/sendkit",
+  "version": "0.0.0",
+  "type": "module",
+  "dependencies": {
+    "commander": "^15.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.1"
+  }
+}

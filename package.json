@@ -1,0 +1,11 @@
+{
+  "name": "sendkit-workspace",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev:cli" : "bun run packages/cli/src/index.ts"
+  }
+}
