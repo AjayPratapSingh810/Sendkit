@@ -2,11 +2,17 @@
   "name": "sendkit-workspace",
   "private": true,
   "workspaces": [
+    "apps/*",
     "packages/*"
   ],
   "type": "module",
+  "dependencies": {
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2"
+  },
   "scripts": {
-    "dev:cli" : "bun run packages/cli/src/index.ts",
-    "dev:mcp-local": "bun run packages/mcp-local/src/index.ts"
+    "dev:cli": "node init && bun run packages/cli/src/index.ts",
+    "dev:mcp-local": "node init && bun run packages/mcp-local/src/index.ts",
+    "dev:mcp-remote": "node init && bun run apps/mcp-remote/src/index.ts"
   }
 }
